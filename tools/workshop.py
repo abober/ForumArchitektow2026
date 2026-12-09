@@ -84,8 +84,18 @@ def file_text(path):
     return path.read_text(encoding="utf-8")
 
 
+class WorkshopNotInitialized(ValueError):
+    """The local profile has not been created yet."""
+
+
 def load_profile():
-    data = json.loads(location(ROOT, MARKER).read_text(encoding="utf-8"))
+    try:
+        data = json.loads(location(ROOT, MARKER).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        raise WorkshopNotInitialized(
+            "Workshop not initialized. Read README.md for an overview or run "
+            "'python3 tools/workshop.py init' when you want to set it up."
+        ) from None
     if not isinstance(data, dict) or data.get("schema") != SCHEMA:
         raise ValueError("Unknown workshop schema.")
     if data.get("setup") not in {"draft", "active"}:
@@ -298,7 +308,15 @@ def note_paths(args):
 
 
 def status(args):
-    data = load_profile()
+    try:
+        data = load_profile()
+    except WorkshopNotInitialized as error:
+        data = {
+            "schema": SCHEMA,
+            "name": None,
+            "setup": "not-initialized",
+            "next_step": str(error),
+        }
     data["root"] = str(ROOT)
     data["work_types"] = sorted(p.stem for p in location(ROOT, "work-types").glob("*.md"))
     data["contexts"] = sorted(p.parent.name for p in location(ROOT, "contexts").glob("*/context.md"))
@@ -366,7 +384,7 @@ def main():
             command.add_argument("--next-step", required=True)
     args = parser.parse_args()
     try:
-        if args.command != "init":
+        if args.command not in {"init", "status"}:
             load_profile()
         args.action(args)
     except (OSError, ValueError, UnicodeError) as error:

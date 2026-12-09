@@ -2,6 +2,12 @@
 
 Otwórz folder startera w swoim asystencie. Zacznij od konfiguracji albo skopiuj prompt do zadania, które już prowadzisz. Fragmenty w nawiasach kwadratowych zastąp własnymi informacjami. Przykładowe sprawy i dane są fikcyjne. [README](README.md) opisuje konfigurację, strukturę folderów i polecenia terminalowe.
 
+## Obejrzyj repozytorium po sklonowaniu
+
+> Przeczytaj README.md i AGENTS.md. Wyjaśnij mi, dla kogo jest starter, jak zapisuje stan pracy i co pokazuje pierwszy przykład. Na razie obejrzyj tylko pliki z repozytorium.
+
+Ten prompt działa od razu po sklonowaniu. Lokalny `workshop.json` powstaje podczas konfiguracji.
+
 ## Pierwsze uruchomienie
 
 > Przeczytaj AGENTS.md w tym folderze. Rozpoznaj warsztat po jego pliku konfiguracyjnym. Jeśli to pierwszy start, utwórz konfigurację roboczą i zadaj mi po kolei pytania o moją rolę, preferowany język dokumentacji, dostępne źródła, granice dostępu do danych i jedną powtarzalną czynność architektoniczną. Zapisz odpowiedzi, pokaż mapę folderów i zaproponuj pierwszy typ sprawy. Zacznijmy od danych przykładowych.

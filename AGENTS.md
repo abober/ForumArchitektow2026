@@ -1,6 +1,8 @@
 # Zgredek Architecture Workshop
 
-Start here for each new conversation and after switching folders. Run `python3 tools/workshop.py status` or read `workshop.json`. If it is absent or the schema differs, confirm the selected root before loading local context. Print the workshop name, current case and next step in one line during setup or resume. An unfamiliar folder or a similar name does not authorize loading another workspace.
+For a request to read, explain or review this repository, start with [README.md](README.md) and inspect the relevant instructions, tools or examples. A fresh clone has no local `workshop.json`. Repository exploration is read-only and can be completed immediately.
+
+For setup or case work, run `python3 tools/workshop.py status` if a terminal is available. If there is no local profile, initialize it only when the user asks to set up or start using the workshop. If an existing profile cannot be read, report the issue before using its context. During setup or resume, identify the workshop, relevant case and next step. An unfamiliar folder or a similar name grants no authority to load another workspace.
 
 Read the applicable rules and skill below. Resolve paths from this folder. Apply [plain-language communication](.agents/rules/communication.md) to all user-facing replies.
 

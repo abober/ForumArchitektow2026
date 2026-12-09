@@ -6,6 +6,13 @@ This kit accompanies **Beyond vibe architecting** at Forum Architektów IT 2026.
 
 ## Start here
 
+You can read or ask an assistant to explain this repository immediately after cloning. Start with this README and the examples. The local `workshop.json` is created during setup, and `python3 tools/workshop.py status` reports `not-initialized` on a fresh clone.
+
+> Read README.md and AGENTS.md. Explain who this workshop is for, how it stores work, and what the first example does. Inspect the repository only.
+
+Use the steps below when you want to set up your own workshop.
+
+
 1. Use the **whole** starter folder as the workspace, including `.agents/`. Make a copy if you want to keep a clean template. Use one folder per access boundary. For a first run, leave connectors off and use the training case.
 2. Open that folder in your assistant. Paste the setup prompt below. If you prefer the terminal, run `python3 tools/workshop.py init --name "My Architecture Workshop"`. This creates or completes the scaffold, preserves existing records and leaves a new setup in draft.
 3. Answer the setup questions about your role, sources, one recurring task and data boundary. The assistant should record the profile and show the paths. Start the synthetic case from [the examples](examples/share-requests.md). Compare your result with the [worked first pass](examples/first-pass.md).
