@@ -1,0 +1,10 @@
+{
+  "schema": "zgredek-atlassian-snapshot/v1",
+  "site": "https://example.atlassian.net",
+  "product": "confluence",
+  "object_id": "20001",
+  "revision": "1",
+  "fields": {
+    "decision_summary": "Approval owner remains open"
+  }
+}

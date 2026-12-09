@@ -1,0 +1,15 @@
+/workshop.json
+/inbox/
+/contexts/
+/knowledge/
+/work-types/
+/sessions/
+/improvements/
+/outputs/
+/evidence/
+.venv*/
+.cache/
+__pycache__/
+.env
+.env.*
+node_modules/

@@ -1,0 +1,11 @@
+{
+  "schema": "zgredek-atlassian-snapshot/v1",
+  "site": "https://example.atlassian.net",
+  "product": "jira",
+  "object_id": "10001",
+  "revision": "2",
+  "fields": {
+    "status": "In review",
+    "summary": "Daily totals"
+  }
+}
