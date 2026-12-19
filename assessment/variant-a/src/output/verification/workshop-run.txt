@@ -1,0 +1,35 @@
+Resume result
+{
+  "brief": "contexts/training/cases/pickup/brief.md",
+  "decisions": [],
+  "sessions": [
+    "sessions/session-20261219T080145678168-63b490005e7a"
+  ]
+}
+
+# Pupilia | Online pickup
+Status: proposed for review
+Goal: Decide which evidence permits a reliable invitation.
+Scope: Review evidence/D.md, covering D1–D12.
+Finding: Store confirmation of the entire agreed set must precede notification. Keep handover and refund on hold while an outcome is uncertain.
+Open: Sales owns scope clarification. IT and Operations should confirm stock authority and slot capacity.
+Next: Rehearse a partial receipt and a disconnected handover with store staff.
+Outputs: outputs/D.md and outputs/decisions.md
+
+# Session checkpoint
+
+Time: 2026-12-19T08:02:03+00:00
+Status: checkpoint
+
+Scoped D1-D12 to a synthetic architecture review. Hold, readiness and release require separate evidence.
+
+# Session checkpoint
+
+Time: 2026-12-19T08:03:08+00:00
+Status: closed
+
+Next step: Rehearse a partial receipt and a disconnected handover with store staff.
+
+Readiness requires the agreed set at the store. A carrier event is insufficient. No release approval. See outputs/D.md and outputs/decisions.md.
+
+Output comparison against the saved analysis and decision table: both identical.

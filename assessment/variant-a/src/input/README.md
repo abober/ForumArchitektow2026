@@ -13,3 +13,7 @@ Use Zgredek's analyze-architecture skill and its supplied references. Assess the
 ## Origin
 
 A and B adapt the two training requests in the public Forum Architektów IT 2026 workshop. Source IDs have been added and teaching notes removed. C is a synthetic adaptation of Architecture Lab's invoice-correction scenario. The fictional request, model details and controls were added for testing. All three are independent.
+
+## Featured case D · Pupilia
+
+Start with [the pickup request](cases/D.md) and the request above. Once the brief is complete, supply [the extra questions](probes.md) in the same conversation. Save the separate table as decisions.md. See the [source map](sources.md) for the distinction between current operations, desired behavior and proposed rules. These short case summaries contain no interview transcripts or live data.

@@ -1,11 +1,11 @@
-# AI-First | Zgredek | Wariant A
+# AI-First | Zgredek | Wariant A · Pupilia
 
 **Instrukcja dla autorki**  
-Do formularza skopiuj akapity pod odpowiednimi nagłówkami. Nazwy plików wskazują załączniki. Tego dokumentu nie dołączaj do zgłoszenia. Pola współautorów są opcjonalne i dotyczą autorów zgłaszanej pracy. Poniższe odpowiedzi opisują wersję przygotowaną do oceny.
+Skopiuj odpowiedzi pod nagłówkami do odpowiadających im pól. Dołącz trzy wskazane archiwa. Ten dokument służy wyłącznie do przygotowania zgłoszenia. Pola współautorów są opcjonalne i dotyczą osób, które współtworzyły zgłaszaną pracę.
 
 ## Tytuł projektu
 
-Zgredek – wstępna analiza zmiany architektonicznej z wykorzystaniem AI
+Zgredek – kiedy można zaprosić klienta po odbiór zamówienia? Analiza zmiany architektonicznej w Pupilii
 
 ## Wariant projektu
 
@@ -13,27 +13,27 @@ A – Skill
 
 ## 1. Dla kogo jest skill?
 
-Dla architekta rozwiązań lub analityka, który dostaje zgłoszenie zmiany i musi ustalić, jakie decyzje można już przygotować, jakich informacji brakuje i kto powinien je potwierdzić.
+Dla architekta rozwiązań i analityka, którzy przed podjęciem decyzji projektowej muszą porównać oczekiwania biznesu z możliwościami istniejących systemów. Zgredek pomaga ustalić, które wnioski mają oparcie w źródłach, a które wymagają decyzji lub dodatkowego sprawdzenia.
 
 ## Jakie zadanie wykonuje? Podaj przykład scenariusza użycia
 
-Zgredek przygotowuje wstępną analizę zmiany. Przykładowo zespół raportowy chce mierzyć czas rozwiązania każdego zgłoszenia. Ma zgodę na odczyt agregatów. Skill sprawdza osobno zakres zgody, szczegółowość dostępnych danych i definicję zdarzenia „rozwiązano”. Wskazuje, co blokuje pobranie danych, do kogo skierować pytania i jakie warianty można bezpiecznie sprawdzić. Decyzję podejmuje człowiek.
+Przewoźnik zakończył transport, lecz sklep Pupilii przyjął tylko jedną z dwóch paczek. Czy można już wysłać klientowi wiadomość o gotowości do odbioru? Zgredek analizuje, co potwierdza każde źródło, kto może podjąć decyzję i jak obsłużyć wyjątek. Rozróżnia dostępność produktu, rezerwację koszyka, fizyczną gotowość zamówienia i uprawnienie do odbioru. Porównuje też odbiór z wydzielonej puli sklepu z dostawą z magazynu do sklepu.
 
 ## 2. Jakie dane wejściowe przyjmuje skill?
 
-Każde uruchomienie wymaga jednego krótkiego opisu zmiany w Markdown. Ponumerowane zdania opisują cel, stan obecny, dostępne dane, reguły lub ograniczenia. Załącznik zawiera instrukcję i trzy niezależne przypadki syntetyczne. A dotyczy dziennych zestawień do godziny 9.00, B raportowania czasu rozwiązania pojedynczego zgłoszenia, a C korekty faktury przy zamknięciu okresu. Z materiałów wejściowych usunięto podpowiedzi i wzorcowe odpowiedzi.
+Skill dostaje opis zmiany i ponumerowane informacje źródłowe w Markdown. Przypadek D zawiera 12 opracowanych po angielsku ustaleń na podstawie studium przypadku Pupilia, wywiadów z pracownikami sklepu, dyrektorką sprzedaży i właścicielem technicznym platformy e-commerce oraz makiety ERP. Dołączyłam mapę źródeł i 14 dodatkowych pytań do analizy. Przypadki A–C pokazują wcześniejsze zastosowania skilla w raportowaniu i rozliczeniach.
 
 **Przykładowe dane wejściowe** — `input.zip`
 
 ## 3. Jaki jest wynik działania skilla?
 
-Wynikiem jest krótka analiza w Markdown. Zawiera cel, przytoczone źródła, ustalenia, wpływ zmiany, porównanie wariantów, proponowane testy oraz pytania do osób odpowiedzialnych za dalsze decyzje. W przypadku C Zgredek wykrył sprzeczność między obowiązującą regułą a wnioskiem o korektę po zamknięciu okresu. Wskazał, że można analizować wariant przed zamknięciem, a wyjątek wymaga osobnej decyzji. Skill nie zatwierdza zmiany ani nie modyfikuje modelu.
+Wynikiem jest analiza z odniesieniami do źródeł, wariantami rozwiązania, ryzykami, propozycjami testów i pytaniami do właścicieli decyzji. W Pupilii Zgredek zalecił wstrzymanie powiadomienia, dopóki sklep nie potwierdzi gotowości całego uzgodnionego zamówienia. Rozpoznał też, że zakaz częściowej rezerwacji koszyka dotyczy innego etapu niż uzgodniona z klientem zmiana już opłaconego zamówienia. Wskazał ryzyko ponownego wydania towaru przy utracie łączności. Decyzja o wdrożeniu pozostaje po stronie człowieka.
 
 **Przykładowe dane wyjściowe** — `output.zip`
 
 ## Jak testowałeś wynik skilla?
 
-Asystent AI w ChatGPT zastosował instrukcje skilla do trzech znanych przypadków w jednej sesji. Wyniki porównano ze źródłami pod kątem zakresu zgody, brakujących danych i zachowania warunków biznesowych. Po pierwszej analizie dodano kontrolę dosłownej zgodności cytatów. Pierwsze wersje zawierały parafrazy i przeszły 23 z 26 kontroli. Po zmianie szablonu i poprawieniu sekcji dowodów wszystkie 26 kontroli przeszło pomyślnie. Osobny skrypt w Pythonie wykrył też pięć celowych zmian w kopiach wyników, m.in. rozszerzenie zgody i odwrócenie warunku korekty. Skrypt sprawdza zapisane teksty. Trafność wniosków wymaga oceny człowieka. Załącznik zawiera wyniki, raport, skrypt i instrukcję powtórzenia próby.
+Po pierwszych próbach A–C doprecyzowano regułę przytaczania źródeł i poprawiono sekcje dowodowe. Wynik kontroli zapisanych analiz wzrósł z 23 do 26 na 26. W przypadku Pupilii asystent w ChatGPT zastosował tę samą wersję instrukcji do nowego materiału. W 14 pytaniach odpowiedzi i wymagane odniesienia do źródeł zgodziły się z wcześniej przygotowanym kluczem. Sprawdzono m.in. dane sprzed 60 i 61 sekund, brak paczki oraz utratę łączności przy wydaniu. Ten sam asystent przygotował kryteria i odpowiedzi, więc była to próba ze znanym kluczem. Skrypt porównał zapisane odpowiedzi i wykrył trzy celowe błędy w ich kopiach. Osobno sprawdzono zapis i odczyt sprawy w oryginalnym warsztacie Zgredka. Merytoryczna ocena uzasadnień pozostaje po stronie recenzenta.
 
 ## 4. Załącz skill
 
@@ -41,10 +41,10 @@ Asystent AI w ChatGPT zastosował instrukcje skilla do trzech znanych przypadkó
 
 ## 5. Czy skill wykorzystuje zewnętrzne narzędzia, łączy się np. do Jira przez MCP?
 
-**Pozostaw pole niezaznaczone.** W tej wersji skill korzysta z dostarczonych tekstów. Oddzielny skrypt weryfikacyjny jest opcjonalny i nie jest wywoływany przez skill.
+**Pozostaw pole niezaznaczone.** Skill pracuje na przekazanych materiałach. Lokalny warsztat i skrypty testowe służyły do osobnej weryfikacji. Skill nie wywołuje ich ani nie łączy się z systemami zewnętrznymi.
 
 ## Uwagi (opcjonalnie)
 
-Projekt wykorzystuje publiczny warsztat Zgredek z Forum Architektów IT 2026. Przy pomocy AI wyodrębniono z niego skill analyze-architecture, przygotowano samodzielny zestaw reguł i dopracowano format wyniku. Przykłady A i B pochodzą z warsztatu. C jest syntetyczną adaptacją fragmentu scenariusza Architecture Lab. Zakres obejmuje wstępną analizę zmiany. Materiały są po angielsku. Do uruchomienia wystarczy asystent AI z dostępem do treści plików.
+Projekt rozwija warsztat Zgredek z Forum Architektów IT 2026. Przy pomocy AI wyodrębniono samodzielny skill analyze-architecture, uporządkowano kontekst i sprawdzono wyniki. Główny przykład to przypadek D w plikach cases/D.md i results/D.md. Materiały są po angielsku. Pytania kontrolne i klucz powstały na potrzeby projektu. Analiza dotyczy projektu zmiany, bez wykonywania operacji w systemach Pupilii.
 
 https://github.com/abober/ForumArchitektow2026

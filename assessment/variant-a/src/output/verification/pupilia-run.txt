@@ -1,0 +1,25 @@
+Brief structure PASS
+Brief source set PASS
+Brief exact evidence PASS
+Brief section references PASS
+Brief two options PASS
+Brief decision footer PASS
+Probe 01 ALLOW PASS
+Probe 02 BLOCK PASS
+Probe 03 BLOCK PASS
+Probe 04 BLOCK PASS
+Probe 05 BLOCK PASS
+Probe 06 BLOCK PASS
+Probe 07 ALLOW PASS
+Probe 08 ALLOW PASS
+Probe 09 BLOCK PASS
+Probe 10 REVIEW PASS
+Probe 11 REVIEW PASS
+Probe 12 BLOCK PASS
+Probe 13 BLOCK PASS
+Probe 14 BLOCK PASS
+Format and evidence 6 of 6
+Decisions with required source IDs 14 of 14
+Negative control 03 DETECTED
+Negative control 06 DETECTED
+Negative control 10 DETECTED
