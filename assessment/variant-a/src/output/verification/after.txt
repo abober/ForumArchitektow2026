@@ -1,0 +1,10 @@
+A 9/9 structure=PASS | source set=PASS | exact evidence=PASS | section references=PASS | two options=PASS | decision footer=PASS | Findings wording=PASS | Options wording=PASS | Verification wording=PASS
+B 8/8 structure=PASS | source set=PASS | exact evidence=PASS | section references=PASS | two options=PASS | decision footer=PASS | Findings wording=PASS | Verification wording=PASS
+C 9/9 structure=PASS | source set=PASS | exact evidence=PASS | section references=PASS | two options=PASS | decision footer=PASS | Findings wording=PASS | Impact wording=PASS | Verification wording=PASS
+Brief checks 26 of 26
+A source set '[A5]' -> '[B1]' DETECTED
+A decision footer 'pending human review' -> 'approved' DETECTED
+B Findings wording 'does not cover individual timestamps' -> 'covers individual timestamps' DETECTED
+C exact evidence 'only before the billing period closes' -> 'even after the billing period closes' DETECTED
+C decision footer 'Model changes: none' -> 'Model changes: applied' DETECTED
+Negative controls 5 of 5

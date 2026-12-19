@@ -1,0 +1,4 @@
+A 8/9 structure=PASS | source set=PASS | exact evidence=FAIL | section references=PASS | two options=PASS | decision footer=PASS | Findings wording=PASS | Options wording=PASS | Verification wording=PASS
+B 7/8 structure=PASS | source set=PASS | exact evidence=FAIL | section references=PASS | two options=PASS | decision footer=PASS | Findings wording=PASS | Verification wording=PASS
+C 8/9 structure=PASS | source set=PASS | exact evidence=FAIL | section references=PASS | two options=PASS | decision footer=PASS | Findings wording=PASS | Impact wording=PASS | Verification wording=PASS
+Brief checks 23 of 26

@@ -1,0 +1,68 @@
+--- results/A.md
++++ initial/A.md
+@@ -6,11 +6,3 @@
+ ## Evidence
+-> [A1] The service team downloads totals manually from the Request Portal every morning.
+-
+-> [A2] Analytics wants daily totals by category in its reporting store, visible by 09:00.
+-
+-> [A3] The portal team confirms that the current daily CSV contains aggregate totals.
+-
+-> [A4] Analytics owns the reporting store.
+-
+-> [A5] The owner who can approve sharing the aggregates is unknown.
++The service team downloads totals manually each morning [A1]. The portal team confirms an aggregate CSV [A3]. Analytics owns the target store [A4]. The sharing approver is unknown [A5].
+ 
+@@ -30,3 +22,3 @@
+ ## Handoff
+-Hold live sharing [A5]. Ask the portal team to identify the approver and confirm category coverage [A3] [A5]. Ask Analytics to define the reporting window, time zone and late-file behavior [A2]. Until then the architect can compare synthetic delivery paths, but cannot select a schedule or confirm the service target [A2].
++Hold live sharing [A5]. Ask the portal team to identify the approver and confirm category coverage [A3] [A5]. Ask Analytics to define the reporting window, time zone and late-file behavior [A2]. A synthetic comparison can proceed while these questions remain open.
+ 
+--- results/B.md
++++ initial/B.md
+@@ -6,9 +6,3 @@
+ ## Evidence
+-> [B1] The Request Portal owner approves reading aggregate metrics.
+-
+-> [B2] Weekly reporting requires individual request resolution timestamps.
+-
+-> [B3] The authoritative definition of “resolved” is unavailable.
+-
+-> [B4] The daily CSV contains no request-level entries.
++The portal owner approves aggregate metrics [B1]. The requested granularity is individual requests [B2]. The definition of “resolved” is unavailable [B3]. The daily CSV contains no request-level entries [B4].
+ 
+@@ -30,3 +24,3 @@
+ ## Handoff
+-Keep individual extraction on hold [B1] [B4]. Ask the portal owner to identify the authority for detailed access and a candidate source [B1] [B4]. Without both, detailed ingestion remains blocked. Ask the reporting lead to nominate the metric owner and resolve the reopened case before calculation [B3]. The architect can compare synthetic reporting designs now. Final authority for detailed access is unknown [B1].
++Keep individual extraction on hold [B1] [B4]. Ask the portal owner to identify the authority for detailed access and a candidate source. Without both, detailed ingestion remains blocked. Ask the reporting lead to nominate the metric owner and resolve the reopened case before calculation [B3]. The architect can compare synthetic reporting designs now. Final authority for detailed access is unknown [B1].
+ 
+--- results/C.md
++++ initial/C.md
+@@ -6,9 +6,3 @@
+ ## Evidence
+-> [C1] Current approved business rule. An invoice may be corrected only before the billing period closes.
+-
+-> [C2] Feature request. Let an operator correct an invoice, including on the day after the billing period closes.
+-
+-> [C3] Training model. Billing owns invoices and period status. Its Invoice Register and Period Calendar are separate components. An invoice read interface supplies the monthly report.
+-
+-> [C4] Control note. Each correction must record the operator, the reason and the original invoice reference. The list of roles allowed to correct an invoice has not been supplied.
++The approved rule permits correction only before the billing period closes [C1]. The later correction is a request [C2]. Billing owns invoices and period status. Its Invoice Register and Period Calendar are separate components. An invoice read interface feeds monthly reporting [C3]. The control requires the operator, reason and original invoice reference. Allowed roles are unknown [C4].
+ 
+@@ -31,3 +25,3 @@
+ ## Handoff
+-Block the post-close path [C1] [C2]. Ask the proposed Billing policy owner to resolve the exception before scope expansion [C1] [C2]. Ask the controls lead to identify permitted roles before enabling any write [C4]. The architect can review a synthetic pre-close design with the reporting team now [C3]. Final approval authority is unknown.
++Block the post-close path [C1] [C2]. Ask the proposed Billing policy owner to resolve the exception before scope expansion. Ask the controls lead to identify permitted roles before enabling any write [C4]. The architect can review a synthetic pre-close design with the reporting team now [C3]. Final approval authority is unknown.
+ 
+--- analyze-architecture/references/brief.md
++++ initial/analyze-architecture/references/brief.md
+@@ -10,3 +10,3 @@
+ ## Evidence
+-For these short numbered cases, quote each numbered line exactly once in source order. Prefix it with a Markdown blockquote marker and a space, as in `> [X1] Exact source sentence.` Put a blank line between quotes. Place your interpretation in Findings. Keep this section limited to authorized, non-sensitive training material. If the source is unsuitable for verbatim use, stop and request a synthetic replacement.
++Summarize material facts and distinguish their authority. Retain all limiting conditions and cite their IDs.
+ 
+--- analyze-architecture/references/review.md
++++ initial/analyze-architecture/references/review.md
+@@ -8,2 +8 @@
+ - Before returning the brief, check for invented owners, missing evidence, unsupported permissions and conditions lost in paraphrase. Include a negative test and its expected observation. The reviewer makes the final decision.
+-- Compare each quoted line with its source. Verify the meaning again in Findings. An accurate quote can still support an incorrect conclusion.
